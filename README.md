@@ -181,6 +181,50 @@ responsibility.
 
 
 
+
+---
+
+## 2. `DISCLAIMER.md`
+
+```markdown
+# ⚠️ DISCLAIMER / إخلاء المسؤولية
+
+## English
+This software is provided **strictly for educational purposes**.
+It is intended to be used in **authorized environments only**, such as:
+- Your own personal lab / virtual machines
+- Authorized penetration tests with **written permission**
+- CTF competitions
+- Security research with explicit consent
+
+**Prohibited uses include (but are not limited to):**
+- Accessing systems you do not own
+- Any activity that violates local, national, or international law
+- Malicious attacks, data theft, or unauthorized access
+
+The authors and contributors **are not responsible** for any illegal or
+unethical use. You are solely responsible for your actions. By using this
+software you agree to comply with all applicable laws and take full
+responsibility.
+
+## العربية
+هذا البرنامج يُقدَّم **للأغراض التعليمية فقط**.
+وهو مخصص للاستخدام في **البيئات المصرح بها فقط**، مثل:
+- المختبر الشخصي / الأجهزة الوهمية الخاصة بك
+- اختبارات الاختراق المصرح بها **بإذن كتابي**
+- مسابقات CTF
+- البحث الأمني بموافقة صريحة
+
+**الاستخدامات المحظورة تشمل (على سبيل المثال لا الحصر):**
+- الوصول إلى أنظمة لا تملكها
+- أي نشاط يخالف القوانين المحلية أو الوطنية أو الدولية
+- الهجمات الخبيثة أو سرقة البيانات أو الوصول غير المصرح به
+
+المؤلفون والمساهمون **غير مسؤولين** عن أي استخدام غير قانوني أو غير أخلاقي.
+أنت وحدك المسؤول عن أفعالك. باستخدامك لهذا البرنامج فإنك توافق على
+الالتزام بجميع القوانين المعمول بها وتتحمل المسؤولية الكاملة.
+
+
 ### Setup
 ```bash
 pip install -r requirements.txt
